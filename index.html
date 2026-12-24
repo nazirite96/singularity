@@ -62,6 +62,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .beat.on::before{opacity:1}
 .beat[data-at=under]{top:calc(50% + clamp(34px,6vh,62px))}
 .beat[data-at=mid]{top:50%;transform:translateY(-50%)}
+.beat[data-at=date]{top:calc(50% + clamp(32px,6.3vw,94px)*1.28 + clamp(4px,1.6vh,16px))}
 .beat[data-at=high]{top:clamp(76px,15vh,170px)}
 .beat.big p{max-width:none;font-size:clamp(32px,6.3vw,94px);font-weight:200;line-height:1.28;letter-spacing:-.04em}
 .beat.slim p{max-width:17.6em}
@@ -205,8 +206,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <dd>인도네시아 술라웨시의 동굴에서 발견된, 최소 6만 7,800년 전의 손자국입니다. <a href="https://doi.org/10.1038/s41586-025-09968-y">Nature, 2026</a>.</dd>
       <dt>167년, 34일, 27분, 0.9초</dt>
       <dd>30만 년을 1,800으로 거듭 나눈 값입니다. 1,800은 30초를 1초에 60장씩 나눈 장수입니다.</dd>
-      <dt>2026년 11월 13일 금요일</dt>
-      <dd>von Foerster, Mora, Amiot가 1960년 11월 4일에 발표한 논문의 제목에 들어 있는 날짜이며, 제1저자의 생일이기도 합니다. <a href="https://doi.org/10.1126/science.132.3436.1291">Science 132, 1291–1295</a>. 세계 인구가 과거 2천 년의 추세대로 늘어날 때 무한대가 되는 날을 계산했습니다. 실제 인구 증가율은 1963년에 가장 높았고 그 뒤로 낮아졌습니다. <a href="https://ourworldindata.org/population-growth-over-time">Our World in Data</a>.</dd>
+      <dt>2016년 3월 13일 일요일</dt>
+      <dd>이세돌 9단이 구글 딥마인드 챌린지 매치 제4국에서 알파고에 180수 만에 불계승한 날입니다. <a href="https://www.busan.com/view/busan/view.php?code=20160313000118">부산일보</a>. 알파고는 이세돌 9단과 둔 다섯 판부터 2017년 5월 27일 은퇴할 때까지 68승 1패를 기록했고, 그 1패가 이 대국입니다. <a href="https://m.seoul.co.kr/news/2017/05/27/20170527500057">서울신문</a>.</dd>
       <dt>64번의 예측</dt>
       <dd>직전에 누른 순서를 세어 다음 방향을 맞히는 표 열 개의 의견을 합칩니다. 사람은 같은 방향을 연달아 누르기를 꺼린다는 경향을 초깃값으로 넣었습니다. 예측은 누르기 전에 정해지고, 누른 기록은 저장하거나 전송하지 않습니다.</dd>
       <dt>블랙홀</dt>
@@ -240,11 +241,11 @@ const T = {
   a: ['인류가 살아온 30만 년을 30초로 줄였습니다.', '지금부터 1초에 1만 년씩 지나갑니다.'],
   b: ['방금 마지막 1.2초 동안 문명이 지나갔습니다.', '밝게 남은 단어들은 마지막 한 장면에 한꺼번에 나타났습니다.'],
   c: ['1초를 60장으로 나누면, 30초는 1,800장입니다.', '가운데에 있는 마지막 한 장에 167년이 들어 있습니다.', '당신이 만난 모든 사람과 당신이 기억하는 모든 날이 그 한 장에 있습니다.', '그 한 장을 다시 1,800장으로 나눕니다.', '이번에는 마지막 한 장이 34일입니다.', '한 번 더 나누면 27분입니다.', '한 번 더 나누면 0.9초입니다.', '심장이 한 번 뛰는 시간입니다.', '30만 년에서 지금 이 순간까지, 네 번 만에 도착했습니다.'],
-  d: ['특이점은 인간이 그 너머를 예측할 수 없게 되는 지점을 뜻합니다.', '그런데 반대 방향의 예측은 이미 시작되었습니다.', '왼쪽과 오른쪽을 마음대로 64번 눌러 주세요.\n아무도 맞히지 못하게 눌러 보세요.', '빨리 누를수록 좋습니다. 생각하지 말고 눌러 주세요.'],
-  e: ['여기에는 인공지능을 쓰지 않았습니다.\n당신이 누른 순서를 세어 둔 작은 표 열 개가 전부입니다.', '지금 이 문장은 그 표보다 조금 더 큰 모델이 썼습니다.', '그리고 이 글을 읽는 동안, 당신은 사건의 지평선을 넘었습니다.', '아무 느낌도 없었을 것입니다.\n지평선에는 아무 표시가 없어서, 떨어지는 사람은 자신이 언제 넘었는지 알 수 없습니다.'],
-  f: ['1960년, 과학자 세 명이 인구가 무한대가 되는 날짜를 계산해 『사이언스』에 발표했습니다.', '2026년 11월 13일\n금요일', '인구는 무한대가 되지 않았습니다.\n그날 무엇을 하고 있었는지 기억나십니까?', '지평선을 넘는 순간도 그렇게 지나갑니다.'],
+  d: ['블랙홀 안으로 떨어지면 지금의 물리학으로 계산할\u00a0수\u00a0없는 지점에 이릅니다.\n그 지점을 특이점이라고 부릅니다.', '기술 변화가 너무 빨라져 인간이 그\u00a0너머를 예측할\u00a0수\u00a0없게 되는 지점에도 같은 이름을 붙였습니다.', '그런데 기계가 인간을 예측하는\u00a0일은 이미 시작되었습니다.', '왼쪽과 오른쪽을 마음대로 64번 눌러 주세요.\n아무도 맞히지 못하게 눌러 보세요.', '빨리 누를수록 좋습니다. 생각하지 말고 눌러 주세요.'],
+  e: ['방금 그\u00a0예측에는 인공지능을\u00a0쓰지 않았습니다.\n당신이 누른 순서를 세어 둔 작은 표 열 개가 전부입니다.', '지금 이 문장은 인공지능이 썼습니다.\n다음에 올\u00a0단어를 맞히는, 그\u00a0표보다 훨씬 큰 모델입니다.', '그리고 이 글을 읽는 동안, 당신은 사건의 지평선을 넘었습니다.', '아무 느낌도 없었을 것입니다.\n지평선에는 아무 표시가 없어서, 떨어지는 사람은 자신이 언제 넘었는지 알 수 없습니다.'],
+  f: ['인류에게도 그렇게 지나간 날이 있습니다.', '2016년 3월 13일\n일요일', '이세돌 9단이 바둑 인공지능 알파고를 이긴 날입니다.', '알파고는 그 뒤 은퇴할 때까지 사람에게 한 판도 지지 않았습니다.', '그날이 알파고를\u00a0이긴 마지막\u00a0날이\u00a0될\u00a0줄은\n아무도 알\u00a0수\u00a0없었습니다.'],
   r: ['64번 가운데 #번은 당신이 누르기 전에 이미 알고 있었습니다.', '64번 가운데 #번을 당신이 누르기 전에 맞혔습니다. 동전을 던졌다면 32번쯤이었을 것입니다.', '64번 가운데 #번을 맞혔습니다. 동전 던지기와 비슷합니다. 당신은 예측하기 어려운 사람입니다.', '64번 가운데 #번만 맞혔습니다. 예측을 뒤집으면 @번이 맞습니다. 그것도 하나의 규칙입니다.'],
-  g: ['지평선 안쪽에서는 어느 방향으로 움직여도 특이점에 가까워집니다.', '특이점은 장소가 아니라 시간이기 때문입니다.\n앞쪽에 있지 않고, 내일에 있습니다.', '고개를 들어 보겠습니다.', '우주의 모든 별빛이 한 줄로 모이고 있습니다.', '이 모든 것도 한 줄에서 시작되었습니다.', '지금 흘러나오는 글자가 이 페이지를 만든 코드의 전부입니다.', '특이점 너머에 무엇이 있는지는 저도 모릅니다.', '저도 처음 와 보는 곳입니다.', '다음 한 줄은 당신이 쓸 차례입니다.'],
+  g: ['지평선 안쪽에서는 어느 방향으로 움직여도 특이점에 가까워집니다.', '특이점은 장소가 아니라 앞으로\u00a0올\u00a0순간이기 때문입니다.\n내일을 피할 수 없는 것과 같습니다.', '고개를 들어 보겠습니다.', '우주의 모든 별빛이 한 줄로 모이고 있습니다.', '이 모든 것도 한 줄에서 시작되었습니다.', '지금 흘러나오는 글자가 이 페이지를 만든 코드의 전부입니다.', '특이점 너머에 무엇이 있는지는 저도 모릅니다.', '저도 처음 와 보는 곳입니다.', '다음 한 줄은 당신이 쓸 차례입니다.'],
 };
 const CAPTION = [
   [0.5, 4.2, '호모 사피엔스가 나타났습니다.'],
@@ -881,7 +882,7 @@ async function act2() {
 async function act3() {
   S.act = 3; Object.assign(S, { r: 11.5, el: .172, tan: .60, sy: 0, look: 0, roll: 0, flow: 1, disk: 1, sky: 1, expo: 1, veil: 1 }); counter.classList.remove('on'); track.classList.remove('on'); words.replaceChildren();
   A.open(); A.drone(1, 4); A.muffle(15000, 1); tween(P, { tilt: CALM ? 0 : 1, lab: 0 }, 3); tween(S, { veil: 0 }, 3.4, sine); await wait(1.7); tween(P, { a: 0 }, 1.5, sine);
-  hudOn = true; await say(T.d[0]); await say(T.d[1]);
+  hudOn = true; for (const t of T.d.slice(0, 3)) await say(t);
   const log = await sixtyFour(); beatOn = 0;
   if (log.length === 64) await reveal(log); else await tween(S, { r: 1.12, tan: .92, roll: 0 }, 2.4);
   if (log.length === 64) {
@@ -894,10 +895,10 @@ function sixtyFour() {
   const n64 = 64, ora = oracle(), log = []; let next = ora.guess(), idle = 0, hint = null, intro = null;
   marks.className = ''; marks.style.width = ''; marks.hidden = false; marks.replaceChildren(...Array.from({ length: n64 }, () => document.createElement('i')));
   $('keys').hidden = false; $('left').hidden = false; $('left').textContent = 64; $('skip').hidden = false;
-  say(T.d[2], { at: 'high', dur: 1e6, keep: true }); intro = stage.lastElementChild; const r0 = S.r, t0 = S.tan;
+  say(T.d[3], { at: 'high', dur: 1e6, keep: true }); intro = stage.lastElementChild; const r0 = S.r, t0 = S.tan;
   return new Promise(ok => {
     const finish = () => { onKey = null; $('keys').hidden = true; $('left').hidden = true; $('skip').hidden = true; ticks.delete(watch); if (intro) drop(intro); if (hint) drop(hint); if (log.length < n64) marks.hidden = true; ok(log); };
-    const watch = dt => { idle += dt; if (idle > 9 && !hint && log.length < n64) { idle = 0; if (intro) { drop(intro); intro = null; } say(T.d[3], { at: 'high', dur: 1e6, keep: true }); hint = stage.lastElementChild; } };
+    const watch = dt => { idle += dt; if (idle > 9 && !hint && log.length < n64) { idle = 0; if (intro) { drop(intro); intro = null; } say(T.d[4], { at: 'high', dur: 1e6, keep: true }); hint = stage.lastElementChild; } };
     ticks.add(watch); $('skip').onclick = finish;
     onKey = x => {
       idle = 0; if (intro && log.length > 5) { drop(intro); intro = null; } if (hint && log.length > 5) { drop(hint); hint = null; }
@@ -927,12 +928,10 @@ async function act4() {
   tween(S, { r: .86 }, 60, lin);
   await say(T.e[2], { at: 'mid', cls: 'slim', dur: 5.4 }); await say(T.e[3], { at: 'mid', cls: 'slim' });
   await say(T.f[0], { at: 'mid', cls: 'slim' });
-  const days = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(2026, 10, 13)) / DAY + .01);
-  A.muffle(15000, .4); A.bell(146.8, .16); A.bell(220, .10); A.muffle(620, 6);
   const big = await say(T.f[1], { at: 'mid', cls: 'big', dur: 3.6, keep: true });
-  const sub = await say(days === 0 ? '오늘입니다.' : days > 0 ? `${ko(days)}일 전입니다.` : `${ko(-days)}일 남았습니다.`, { dur: 4.2, keep: true });
+  const sub = await say(T.f[2], { at: 'date', cls: 'slim', dur: 4.2, keep: true });
   drop(big); await drop(sub);
-  await say(T.f[2], { at: 'mid', cls: 'slim' }); await say(T.f[3], { at: 'mid', cls: 'slim' });
+  await say(T.f[3], { at: 'mid', cls: 'slim' }); await say(T.f[4], { at: 'mid', cls: 'slim' }); await wait(.8);
 }
 
 /* 안쪽 */
